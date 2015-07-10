@@ -1,3 +1,3 @@
 Welcome to the pigeonhole wiki!
 
-[[pigeonhole/images/pigeonhole.png]]
+[[/pigeonhole/images/pigeonhole.png]]
